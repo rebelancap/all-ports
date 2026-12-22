@@ -998,6 +998,27 @@
           "minOSVersion": "15.0"
         }
       ]
+    },
+    {
+      "name": "007: NightFire",
+      "bundleIdentifier": "com.rebelancap.nightfire",
+      "developerName": "rebelancap",
+      "subtitle": "007: NightFire for iPhone & Vision Pro",
+      "localizedDescription": "The original Xbox version of 007: NightFire (2002), on foot and behind the wheel, running natively on iPhone, iPad and Apple Vision Pro. This is a static recompilation, not an emulator: the game's x86 code is translated ahead of time into C++ and compiled for Apple silicon, with the Xbox's graphics, sound and system layers reimplemented on Vulkan over Metal. Touch controls that follow the game, controllers, gyro aim, 60 or 120 fps and sharper menu pictures. On Apple Vision Pro there is a stereoscopic 3D mode on a big screen that stays put in your room. You need to provide your own game data: a disc image of the Xbox version, USA or Europe.",
+      "iconURL": "https://raw.githubusercontent.com/rebelancap/all-ports/main/assets/nightfire.png",
+      "tintColor": "#EDBF4D",
+      "category": "games",
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-22T09:41:46Z",
+          "localizedDescription": "The original Xbox version of **007: NightFire** (2002) for iPhone, iPad and Apple Vision Pro. First public release. It is a static recompilation, not an emulator: the game's own code runs natively, drawn through Vulkan on Metal.\n\n## What's in it\n\n- The on-foot and the driving missions, up to 120 fps, with adjustable field of view and render resolution, anti-aliasing and ambient occlusion.\n- **Touch controls** that follow the game, with separate layouts for on foot, driving, mounted guns, menus and films, all movable. MFi, Xbox and PlayStation **controllers** start on NightFire's own twin-stick style. Gyro aim on iPhone and iPad.\n- **Apple Vision Pro**: a window, or a stereoscopic **3D mode** on a big screen that stays put in your room (needs a controller).\n- The title, loading and pause menu pictures in a higher resolution, made from the game's own. Settings → Graphics turns them off.\n- 19 achievements, Unlock All Codes, auto aim you can switch off, and a skip for the intro films.\n\n## Install\n\nAdd the SideStore / AltStore source (the app then updates when new versions ship):\n\n**iPhone / iPad:** `https://raw.githubusercontent.com/rebelancap/all-ports/main/apps-ios.json`\n**Apple Vision Pro:** `https://raw.githubusercontent.com/rebelancap/all-ports/main/apps-visionos.json`\n\nOn Apple Vision Pro, first install SideStore onto the headset with\n[iloader](https://github.com/rebelancap/iloader/releases#release-visionos), then add the source in SideStore.\n\nOr download `nightfire-1.0.0-iOS.ipa` / `nightfire-1.0.0-visionOS.ipa` below and sideload it yourself.\n\nRequires iOS 15 or later, or visionOS 26.5 or later.\n\n## You bring the game\n\nYou need to provide your own game data: a disc image (`.iso`) of the **original Xbox** version, USA or Europe, or the folder you extracted it to. The app asks for it on first launch. The PlayStation 2, GameCube and PC versions do not work, and we cannot help you find a copy.\n\n## Known limitations\n\n- Films and the front-end menus look soft: they are 640×480 on the disc.\n- The first visit to a place can stutter while the graphics driver prepares its effects.\n- Not tested: split-screen multiplayer, and the mini helicopter gadget with touch controls. The game was tested with the USA disc.\n\n## Credits\n\nBuilt on [007Nightfire-XBERecomp](https://github.com/TGP482/007Nightfire-XBERecomp) and [XboxXBE-Recomp](https://github.com/TGP482/XboxXBE-Recomp) by TGP482, with work from [nightfire-recomp](https://github.com/hk21x/nightfire-recomp) by hk21x (all MIT). Full credits are in the README. 007: NightFire was developed by Eurocom and published by Electronic Arts; this project is not affiliated with any of the rights holders.",
+          "downloadURL": "https://github.com/rebelancap/nightfire-recomp-ios/releases/download/v1.0.0/nightfire-1.0.0-iOS.ipa",
+          "size": 16355155,
+          "minOSVersion": "15.0"
+        }
+      ]
     }
   ],
   "news": []
