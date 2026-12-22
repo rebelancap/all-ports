@@ -1,0 +1,16 @@
+{
+  "name": "007: NightFire",
+  "bundleIdentifier": "com.rebelancap.nightfire",
+  "repo": "rebelancap/nightfire-recomp-ios",
+  "platforms": [
+    "ios",
+    "visionos"
+  ],
+  "developerName": "rebelancap",
+  "subtitle": "007: NightFire for iPhone & Vision Pro",
+  "localizedDescription": "The original Xbox version of 007: NightFire (2002), on foot and behind the wheel, running natively on iPhone, iPad and Apple Vision Pro. This is a static recompilation, not an emulator: the game's x86 code is translated ahead of time into C++ and compiled for Apple silicon, with the Xbox's graphics, sound and system layers reimplemented on Vulkan over Metal. Touch controls that follow the game, controllers, gyro aim, 60 or 120 fps and sharper menu pictures. On Apple Vision Pro there is a stereoscopic 3D mode on a big screen that stays put in your room. You need to provide your own game data: a disc image of the Xbox version, USA or Europe.",
+  "tintColor": "#EDBF4D",
+  "iosMinOS": "15.0",
+  "visionosMinOS": "26.5",
+  "screenshotURLs": []
+}
